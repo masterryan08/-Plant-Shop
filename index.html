@@ -1,0 +1,351 @@
+<!-- File: index.html (Landing page - English) -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GreenHouse — Modern Plant Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- header include (see header.html) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="products.html">Shop</a>
+          <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container hero">
+      <div class="hero-left">
+        <h1>Bring nature home</h1>
+        <p>
+          Discover beautiful, low-maintenance houseplants with fast shipping and
+          friendly support.
+        </p>
+        <a class="btn" href="products.html">Get Started</a>
+      </div>
+      <div class="hero-right">
+        <img
+          src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=60"
+          alt="houseplants"
+        />
+      </div>
+    </main>
+
+    <section class="container features">
+      <article>
+        <h3>Free shipping</h3>
+        <p>On orders over $50.</p>
+      </article>
+      <article>
+        <h3>Easy returns</h3>
+        <p>30-day money back guarantee.</p>
+      </article>
+      <article>
+        <h3>Expert help</h3>
+        <p>We answer plant care questions fast.</p>
+      </article>
+    </section>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse — All rights reserved.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+<!-- File: products.html (Product listing - English) -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shop — GreenHouse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart (<span id="cart-count-2">0</span>)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container product-list">
+      <h1>Shop Plants</h1>
+      <div class="grid" id="product-grid">
+        <!-- JavaScript will render product cards here -->
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+<!-- File: cart.html (Shopping cart page - English) -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Cart — GreenHouse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container cart-page">
+      <h1>Your Shopping Cart</h1>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <strong>Total: $<span id="cart-total">0.00</span></strong>
+        <button id="checkout-btn" class="btn">Checkout</button>
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+<!-- File: header.html (Header partial example) -->
+<!-- You can include this header HTML across pages or convert into a template/component -->
+<div class="container header-inner">
+  <a href="index.html" class="logo">GreenHouse</a>
+  <nav class="nav">
+    <a href="products.html">Shop</a>
+    <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+  </nav>
+</div>
+
+/* File: styles.css (shared styles) */ :root{--accent:#2f855a;--muted:#6b7280}
+*{box-sizing:border-box} body{font-family:Inter,system-ui,Arial,
+sans-serif;margin:0;color:#111;background:#fcfcfc}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem}
+.logo{font-weight:700;color:var(--accent);text-decoration:none} .nav
+a{margin-left:1rem;text-decoration:none;color:var(--muted)}
+.hero{display:flex;gap:2rem;align-items:center;padding:3rem 0} .hero-left
+h1{font-size:2.2rem;margin:0 0 .5rem} .btn{display:inline-block;padding:.6rem
+1rem;border-radius:8px;background:var(--accent);color:white;text-decoration:none}
+.features{display:flex;gap:1rem;padding:2rem 0} .features
+article{flex:1;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px
+6px rgba(0,0,0,.04);text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 6px
+rgba(0,0,0,.04);display:flex;flex-direction:column} .card
+img{width:100%;height:140px;object-fit:cover;border-radius:6px} .card
+h4{margin:.5rem 0} .card .price{margin-top:auto;font-weight:600} .cart-page
+#cart-items{margin-top:1rem}
+.cart-item{display:flex;gap:1rem;align-items:center;padding:.6rem
+0;border-bottom:1px solid #eee}
+.cart-summary{margin-top:1rem;display:flex;justify-content:space-between;align-items:center}
+.site-footer{padding:1.5rem 0;color:var(--muted);text-align:center} // File:
+scripts.js (shared JS for demo functionality) const products = [
+{id:1,name:'Monstera
+Deliciosa',price:29.99,img:'https://images.unsplash.com/photo-1547516508-0b9a2c3f1d8b?auto=format&fit=crop&w=600&q=60'},
+{id:2,name:'Fiddle Leaf
+Fig',price:49.50,img:'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=60'},
+{id:3,name:'Snake
+Plant',price:15.00,img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=60'},
+{id:4,name:'Pothos',price:12.50,img:'https://images.unsplash.com/photo-1524594154908-0a7a6a2b3b6b?auto=format&fit=crop&w=600&q=60'},
+{id:5,name:'Rubber
+Plant',price:35.00,img:'https://images.unsplash.com/photo-1501009779884-67c2b5d0d0e5?auto=format&fit=crop&w=600&q=60'},
+{id:6,name:'ZZ
+Plant',price:22.00,img:'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=60'}
+]; function initProductGrid(){ const grid =
+document.getElementById('product-grid'); if(!grid) return; grid.innerHTML = '';
+products.forEach(p=>{ const card =
+document.createElement('div');card.className='card'; card.innerHTML = `\n
+<img src="${p.img}" alt="${p.name}" />\n
+<h4>${p.name}</h4>
+\n
+<div class="price">$${p.price.toFixed(2)}</div>
+\n <button class="btn add" data-id="${p.id}">Add to cart</button>`;
+grid.appendChild(card); }); } // simple cart using localStorage function
+getCart(){return JSON.parse(localStorage.getItem('gh_cart')||'[]')} function
+saveCart(c){localStorage.setItem('gh_cart',JSON.stringify(c));updateCartCount();}
+function addToCart(id){const p=products.find(x=>x.id===Number(id));if(!p)
+return;const cart=getCart();const
+existing=cart.find(i=>i.id===p.id);if(existing) existing.qty++;else
+cart.push({id:p.id,name:p.name,price:p.price,qty:1});saveCart(cart);} function
+updateCartCount(){const
+el=document.getElementById('cart-count')||document.getElementById('cart-count-2');if(!el)
+return;const total=getCart().reduce((s,i)=>s+i.qty,0);el.textContent=total}
+function renderCartPage(){const
+mount=document.getElementById('cart-items');if(!mount) return;const
+cart=getCart();mount.innerHTML='';if(cart.length===0){mount.innerHTML='
+<p>Your cart is empty.</p>
+';document.getElementById('cart-total').textContent='0.00';return}
+cart.forEach(item=>{ const
+row=document.createElement('div');row.className='cart-item'; row.innerHTML = `
+<div style="flex: 1">${item.name}</div>
+<div>Qty: ${item.qty}</div>
+<div>$${(item.price*item.qty).toFixed(2)}</div>
+`; mount.appendChild(row); }); const total =
+cart.reduce((s,i)=>s+i.qty*i.price,0);
+document.getElementById('cart-total').textContent=total.toFixed(2); } // event
+delegation document.addEventListener('click',e=>{ if(e.target.matches('.add'))
+addToCart(e.target.dataset.id); if(e.target.id==='checkout-btn'){
+alert('Checkout demo — integrate real payment gateway for production.');
+localStorage.removeItem('gh_cart');renderCartPage(); } }); // initialize where
+appropriate initProductGrid();renderCartPage();updateCartCount();
+
+<!-- Tagalog versions (other language) -->
+
+<!-- File: index.tl.html (Landing page - Tagalog) -->
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GreenHouse — Tindahan ng Halaman</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.tl.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="products.tl.html">Tindahan</a>
+          <a href="cart.tl.html">Cart (<span id="cart-count-tl">0</span>)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container hero">
+      <div class="hero-left">
+        <h1>Ibalik ang kalikasan sa iyong bahay</h1>
+        <p>
+          Maghanap ng magagandang halaman na madaling alagaan — mabilis ang
+          pagpapadala at tumutulong ang aming support.
+        </p>
+        <a class="btn" href="products.tl.html">Magsimula</a>
+      </div>
+      <div class="hero-right">
+        <img
+          src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=60"
+          alt="houseplants"
+        />
+      </div>
+    </main>
+
+    <section class="container features">
+      <article>
+        <h3>Libre ang shipping</h3>
+        <p>Sa orders na lampas ₱3,000.</p>
+      </article>
+      <article>
+        <h3>Madaling ibalik</h3>
+        <p>30-araw na garantiya ng refund.</p>
+      </article>
+      <article>
+        <h3>Dalubhasang tulong</h3>
+        <p>Sagutin namin ang tanong mo tungkol sa pag-aalaga ng halaman.</p>
+      </article>
+    </section>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse — Lahat ng karapatan ay nakalaan.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+<!-- File: products.tl.html (Product listing - Tagalog) -->
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tindahan — GreenHouse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.tl.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="index.tl.html">Bahay</a>
+          <a href="cart.tl.html">Cart (<span id="cart-count-2-tl">0</span>)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container product-list">
+      <h1>Mga Halaman</h1>
+      <div class="grid" id="product-grid-tl">
+        <!-- same products rendered by scripts.js (names are English but you can translate) -->
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
+<!-- File: cart.tl.html (Cart - Tagalog) -->
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cart — GreenHouse</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.tl.html" class="logo">GreenHouse</a>
+        <nav class="nav">
+          <a href="index.tl.html">Bahay</a>
+          <a href="products.tl.html">Tindahan</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container cart-page">
+      <h1>Ang Iyong Cart</h1>
+      <div id="cart-items-tl"></div>
+      <div class="cart-summary">
+        <strong>Kabuuan: ₱<span id="cart-total-tl">0.00</span></strong>
+        <button id="checkout-btn-tl" class="btn">Mag-checkout</button>
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p>&copy; 2025 GreenHouse</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
